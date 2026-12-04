@@ -1,0 +1,14 @@
+{%- comment -%} Renders site.data.advising. include.heading: heading tag for each level (default h3). {%- endcomment -%}
+{%- assign htag = include.heading | default: "h3" -%}
+{%- for group in site.data.advising %}
+<{{ htag }}>{{ group.level }}</{{ htag }}>
+<ul>
+{%- for s in group.students %}
+<li><strong>{{ s.name }}</strong> — {{ s.program }}, {{ s.institution }}. {{ s.role }}. <em>{% if s.status == "completed" %}Completed, {{ s.year }}{% else %}In progress{% endif %}</em>
+{%- if s.title or s.link %}
+<ul><li>{% if s.title %}<em>{{ s.title }}</em>{% endif %}{% if s.link %}{% if s.title %} · {% endif %}<a href="{{ s.link }}">Thesis</a>{% endif %}</li></ul>
+{%- endif %}
+</li>
+{%- endfor %}
+</ul>
+{%- endfor %}

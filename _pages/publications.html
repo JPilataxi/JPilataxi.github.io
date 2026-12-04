@@ -5,8 +5,9 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
+{% if site.author.orcid or site.author.researchgate %}
+  <div class="wordwrap">You can also find my articles on
+  {% if site.author.orcid %}<a href="{{ site.author.orcid }}">ORCID</a>{% endif %}{% if site.author.orcid and site.author.researchgate %} and {% endif %}{% if site.author.researchgate %}<a href="{{ site.author.researchgate }}">ResearchGate</a>{% endif %}.</div>
 {% endif %}
 
 {% include base_path %}

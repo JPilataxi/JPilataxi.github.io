@@ -42,19 +42,7 @@ Research experience
 
 Student supervision
 ======
-### Master's thesis
-* **Francisca Quijada** — M.Sc. in Applied Informatics, Universidad de Valparaíso. Co-advisor. *In progress*
-  * *Predicción de las variables del oleaje en zonas costeras de Chile mediante modelos de aprendizaje automático*
-
-### Undergraduate thesis
-* **Andrés González** — Informatics Engineering, Universidad de Valparaíso. Advisor. *In progress*
-  * *Marco de búsqueda metaheurística de subredes para la optimización de MobileNetV3 en dispositivos embebidos*
-* **Sebastián Rodríguez** — Informatics Engineering, Universidad de Valparaíso. Advisor. *In progress*
-  * *Estimación de los movimientos de los dedos mediante señales sEMG e IMU utilizando TinyML*
-* **Cristián Córdova** — Applied Informatics Engineering, Universidad de Valparaíso. Advisor. *In progress*
-  * *Detección automática de daños en pavimentos mediante aprendizaje profundo en Valparaíso*
-* **Henry Paúl Espinosa Peralta** — Electronic and Control Engineering, Escuela Politécnica Nacional, Ecuador. Advisor. *Completed, 2016*
-  * [Thesis available at the EPN digital library](https://bibdigital.epn.edu.ec/browse?type=author&value=Espinosa+Peralta%2C+Henry+Pa%C3%BAl)
+{% include advising-list.html heading="h3" %}
 
 Publications
 ======
@@ -67,6 +55,12 @@ Publications
 {% endfor %}</ul>
 {% endif %}
 {% endfor %}
+
+Talks
+======
+<ul>{% for post in site.talks reversed %}
+  {% include archive-single-talk-cv.html %}
+{% endfor %}</ul>
 
 Prizes and scholarships
 ======

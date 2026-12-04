@@ -1,0 +1,43 @@
+# Student supervision. Used by the Advising page and the CV page.
+# status: "in_progress" or "completed". Add "link" for a thesis URL.
+
+- level: "Master's thesis"
+  students:
+    - name: "Francisca Quijada"
+      program: "M.Sc. in Applied Informatics"
+      institution: "Universidad de Valparaíso"
+      role: "Co-advisor"
+      status: in_progress
+      year: 2026
+      title: "Predicción de las variables del oleaje en zonas costeras de Chile mediante modelos de aprendizaje automático"
+
+- level: "Undergraduate thesis"
+  students:
+    - name: "Andrés González"
+      program: "Informatics Engineering"
+      institution: "Universidad de Valparaíso"
+      role: "Advisor"
+      status: in_progress
+      year: 2026
+      title: "Marco de búsqueda metaheurística de subredes para la optimización de MobileNetV3 en dispositivos embebidos"
+    - name: "Sebastián Rodríguez"
+      program: "Informatics Engineering"
+      institution: "Universidad de Valparaíso"
+      role: "Advisor"
+      status: in_progress
+      year: 2026
+      title: "Estimación de los movimientos de los dedos mediante señales sEMG e IMU utilizando TinyML"
+    - name: "Cristián Córdova"
+      program: "Applied Informatics Engineering"
+      institution: "Universidad de Valparaíso"
+      role: "Advisor"
+      status: in_progress
+      year: 2026
+      title: "Detección automática de daños en pavimentos mediante aprendizaje profundo en Valparaíso"
+    - name: "Henry Paúl Espinosa Peralta"
+      program: "Electronic and Control Engineering"
+      institution: "Escuela Politécnica Nacional, Ecuador"
+      role: "Advisor"
+      status: completed
+      year: 2016
+      link: "https://bibdigital.epn.edu.ec/browse?type=author&value=Espinosa+Peralta%2C+Henry+Pa%C3%BAl"
